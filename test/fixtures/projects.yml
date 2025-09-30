@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  name: MyString
+  repo_url: MyString
+  provider: MyString
+  default_base: MyString
+
+two:
+  account: two
+  name: MyString
+  repo_url: MyString
+  provider: MyString
+  default_base: MyString
