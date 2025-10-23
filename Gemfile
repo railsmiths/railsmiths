@@ -71,6 +71,6 @@ gem "pundit", "~> 2.5"
 gem "octokit", "~> 10.0"
 gem "jwt", "~> 3.1"
 gem "pgvector", "~> 0.3.2"
-gem "view_component", "~> 4.0"
+gem "view_component", "~> 4.1"
 
 gem "faraday-retry", "~> 2.3"
